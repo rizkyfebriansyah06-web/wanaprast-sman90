@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Sejarah Wanaprasta - Organisasi Pecinta Alam SMAN 90 Jakarta.">
+    <title>Tentang - Wanaprasta</title>
+
+    <!-- ✅ ANTI-FLASH DARK MODE -->
+    <script>
+        (function () {
+            const tema = localStorage.getItem("tema-gelap");
+            if (tema === "aktif" ||
+                (tema === null && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+                document.documentElement.classList.add("dark-mode");
+            }
+        })();
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <!-- CSS Utama -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== HEADER & NAVIGASI ===== -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <a href="index.html" class="logo" style="text-decoration:none;">
+                    <img src="img/foto-logo.jpg.webp" alt="Logo Wanaprasta"
+                        style="height:50px; width:auto; vertical-align:middle; margin-right:12px;">
+                    <span>Wanaprasta</span>
+                </a>
+
+                <nav class="nav-menu" id="navMenu">
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="tentang.html" class="active"><i class="fas fa-info-circle"></i> Tentang</a></li>
+                        <li><a href="buku.html"><i class="fas fa-book"></i> Buku Pedoman</a></li>
+                        <li><a href="galeri.html"><i class="fas fa-camera"></i> Galeri</a></li>
+                        <li><a href="kontak.html"><i class="fas fa-envelope"></i> Kontak</a></li>
+                    </ul>
+                </nav>
+
+                <button id="tombol-tema" class="btn-theme" aria-label="Ubah tema">
+                    <i class="fas fa-moon"></i> Mode Gelap
+                </button>
+
+                <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== KONTEN UTAMA TENTANG ===== -->
+    <main class="about-section">
+        <div class="container">
+            <div class="about-card">
+                <h2>Tentang Wanaprasta</h2>
+                <p>
+                    <strong>Wanaprasta</strong> bermula dari sekelompok siswa SMAN 90 Jakarta yang gemar dengan kegiatan
+                    alam bebas. Kemudian kelompok tersebut mendirikan Organisasi Pecinta Alam yang diberi nama
+                    WANAPRASTA pada tanggal 8 November 1987 di kaki Gunung Salak.
+                </p>
+                <p>
+                    yang di deklarasikan di kawasan Kawah Ratu serta mengangkat Raden Hery Kuswandi menjadi ketua
+                    WANAPRASTA angkatan pertama. Kemudian WANAPRASTA menjadi salah satu kegiatan ekstrakurikuler di SMAN
+                    90 Jakarta.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border:none; justify-content: center; flex-direction: column; text-align: center; gap: 15px; padding: 30px 0;">
+                <p style="margin: 0; font-size: 14px;">&copy; <span id="tahun"></span> Wanaprasta. Designed &amp; Developed by Rizki Febriansyah.</p>
+                <div class="footer-bottom-links" style="justify-content: center; flex-wrap: wrap;">
+                    <a href="index.html">Beranda</a>
+                    <a href="tentang.html">Tentang</a>
+                    <a href="galeri.html">Galeri</a>
+                    <a href="kontak.html">Kontak</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script src="script.js"></script>
+</body>
+
+</html>

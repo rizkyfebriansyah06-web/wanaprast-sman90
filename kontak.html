@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Hubungi Wanaprasta — konservasi alam, pendaftaran relawan, dan kerja sama lingkungan.">
+    <title>Kontak — Wanaprasta</title>
+
+    <!-- ✅ ANTI-FLASH DARK MODE -->
+    <script>
+        (function () {
+            const tema = localStorage.getItem("tema-gelap");
+            if (tema === "aktif" ||
+                (tema === null && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+                document.documentElement.classList.add("dark-mode");
+            }
+        })();
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <!-- CSS Utama (cukup SEKALI) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== HEADER & NAVIGASI ===== -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <a href="index.html" class="logo" style="text-decoration:none;">
+                    <img src="img/foto-logo.jpg.webp" alt="Logo Wanaprasta"
+                        style="height:50px; width:auto; vertical-align:middle; margin-right:12px;">
+                    <span>Wanaprasta</span>
+                </a>
+
+                <nav class="nav-menu" id="navMenu">
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="tentang.html"><i class="fas fa-info-circle"></i> Tentang</a></li>
+                        <li><a href="buku.html"><i class="fas fa-book"></i> Buku Pedoman</a></li>
+                        <li><a href="galeri.html"><i class="fas fa-camera"></i> Galeri</a></li>
+                        <li><a href="kontak.html" class="active"><i class="fas fa-envelope"></i> Kontak</a></li>
+                    </ul>
+                </nav>
+
+                <button id="tombol-tema" class="btn-theme" aria-label="Ubah tema">
+                    <i class="fas fa-moon"></i> Mode Gelap
+                </button>
+
+                <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== KONTEN UTAMA KONTAK ===== -->
+    <main class="contact-section">
+        <div class="container">
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-envelope-open-text"></i>
+                </div>
+
+                <h2>Hubungi Kami</h2>
+                <p class="contact-desc">
+                    Punya pertanyaan seputar organisasi, pendaftaran relawan, atau ingin bekerja sama
+                    dalam aksi konservasi alam? Sampaikan langsung pesan Anda kepada kami.
+                </p>
+
+                <a href="mailto:wanaprasta90@gmail.com" class="contact-btn">
+                    <i class="fas fa-paper-plane"></i>
+                    Kirim Pesan via Email
+                </a>
+
+                <div class="contact-divider">
+                    <span>atau</span>
+                </div>
+
+                <div class="contact-info">
+                    <p>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:wanaprasta90@gmail.com">wanaprasta90@gmail.com</a>
+                    </p>
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i>
+                        Jl. Sabar Raya No. 14, Jakarta Selatan
+                    </p>
+                    <p>
+                        <i class="fas fa-clock"></i>
+                        Senin & Jumat: 15:35 - 17:10
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border:none;">
+                <p>&copy; <span id="tahun"></span> Wanaprasta. Designed &amp; Developed by Rizki Febriansyah.</p>
+                <div class="footer-bottom-links">
+                    <a href="index.html">Beranda</a>
+                    <a href="tentang.html">Tentang</a>
+                    <a href="galeri.html">Galeri</a>
+                    <a href="buku.html">Buku</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button id="backToTop" aria-label="Kembali ke atas">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

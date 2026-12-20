@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Buku Pedoman Wanaprasta — panduan keselamatan pendakian & kode etik konservasi alam.">
+    <title>Buku Pedoman — Wanaprasta</title>
+
+    <!-- ✅ ANTI-FLASH DARK MODE -->
+    <script>
+        (function () {
+            const tema = localStorage.getItem("tema-gelap");
+            if (tema === "aktif" ||
+                (tema === null && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+                document.documentElement.classList.add("dark-mode");
+            }
+        })();
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <!-- CSS Utama (cukup SEKALI) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== HEADER & NAVIGASI ===== -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <a href="index.html" class="logo" style="text-decoration:none;">
+                    <img src="img/foto-logo.jpg.webp" alt="Logo Wanaprasta"
+                        style="height:50px; width:auto; vertical-align:middle; margin-right:12px;">
+                    <span>Wanaprasta</span>
+                </a>
+
+                <nav class="nav-menu" id="navMenu">
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="tentang.html"><i class="fas fa-info-circle"></i> Tentang</a></li>
+                        <li><a href="buku.html" class="active"><i class="fas fa-book"></i> Buku Pedoman</a></li>
+                        <li><a href="galeri.html"><i class="fas fa-camera"></i> Galeri</a></li>
+                        <li><a href="kontak.html"><i class="fas fa-envelope"></i> Kontak</a></li>
+                    </ul>
+                </nav>
+
+                <button id="tombol-tema" class="btn-theme" aria-label="Ubah tema">
+                    <i class="fas fa-moon"></i> Mode Gelap
+                </button>
+
+                <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== KONTEN UTAMA BUKU PEDOMAN ===== -->
+    <main class="book-section">
+        <div class="container">
+            <div class="book-card">
+                <h2>Buku Pedoman Pendaki</h2>
+                <p>
+                    Unduh atau pelajari panduan resmi keselamatan pendakian serta kode etik konservasi
+                    alam di alam liar untuk meminimalkan dampak negatif pada ekosistem.
+                </p>
+
+                <ul class="book-list">
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>Pertolongan Pertama Gawat Darurat dan Manajemen Perjalanan.</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>Biologi dan Zoologi Praktis.</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>Kode Etik Pecinta Alam dan Organisasi.</span>
+                    </li>
+                </ul>
+
+                <!-- ⚠️ PDF harus ADA di folder proyek, BUKAN file:///D:/... -->
+                <a href="file:///D:/folder%20wp/Buku_Panduan_Wanaprasta.pdf" download class="download-btn">
+                    <i class="fas fa-file-pdf"></i> Unduh Buku Pedoman (PDF)
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border:none;">
+                <p>&copy; <span id="tahun"></span> Wanaprasta. Designed &amp; Developed by Rizki Febriansyah.</p>
+                <div class="footer-bottom-links">
+                    <a href="index.html">Beranda</a>
+                    <a href="tentang.html">Tentang</a>
+                    <a href="galeri.html">Galeri</a>
+                    <a href="kontak.html">Kontak</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" aria-label="Kembali ke atas">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

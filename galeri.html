@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Galeri kenangan & dokumentasi kegiatan Wanaprasta SMAN 90 Jakarta Selatan.">
+    <title>Galeri — Wanaprasta</title>
+
+    <!-- ✅ ANTI-FLASH DARK MODE -->
+    <script>
+        (function () {
+            const tema = localStorage.getItem("tema-gelap");
+            if (tema === "aktif" ||
+                (tema === null && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+                document.documentElement.classList.add("dark-mode");
+            }
+        })();
+    </script>
+
+    <!-- Google Fonts (URL DIPERBAIKI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <!-- CSS Utama (cukup SEKALI) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== HEADER & NAVIGASI ===== -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <a href="index.html" class="logo" style="text-decoration:none;">
+                    <img src="img/foto-logo.jpg.webp" alt="Logo Wanaprasta"
+                        style="height:50px; width:auto; vertical-align:middle; margin-right:12px;">
+                    <span>Wanaprasta</span>
+                </a>
+
+                <nav class="nav-menu" id="navMenu">
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="tentang.html"><i class="fas fa-info-circle"></i> Tentang</a></li>
+                        <li><a href="buku.html"><i class="fas fa-book"></i> Buku Pedoman</a></li>
+                        <li><a href="galeri.html" class="active"><i class="fas fa-camera"></i> Galeri</a></li>
+                        <li><a href="kontak.html"><i class="fas fa-envelope"></i> Kontak</a></li>
+                    </ul>
+                </nav>
+
+                <button id="tombol-tema" class="btn-theme" aria-label="Ubah tema">
+                    <i class="fas fa-moon"></i> Mode Gelap
+                </button>
+
+                <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== KONTEN UTAMA GALERI ===== -->
+    <main class="gallery-section">
+        <div class="container">
+            <div class="gallery-header">
+                <h2>Kenangan Wanaprasta</h2>
+                <p>Dokumentasi Kegiatan Wanaprasta SMAN 90 Jakarta Selatan.</p>
+            </div>
+
+            <div class="gallery-grid">
+
+                <!-- Foto 1 -->
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(25).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (26).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (27).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-anggota.jpg.webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(49).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (34).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(38).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(35).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(37).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(40).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(39).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(41).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(42).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (21).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (23).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (24).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(245).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(48).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (10).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (8).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (2).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (9).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-sabah.jpg(1).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-sabah.jpg(2).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-sabah.jpg(3).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-salman 1.jpg.webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-salman 2.jpg.webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-safa 1.jpg.webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-safa.jpg.webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (16).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-Rizki 1.jpg.webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-Rizki 2.jpg.webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(51).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(50).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-delia.jpg.webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-delia 1.jpg.webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-apau.jpg.webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-apau 1.jpg.webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(55).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(56).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(32).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (12).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (17).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg(bayu).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (30).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (31).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (11).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (4).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (5).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (6).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (7).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (19).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-kenangan.jpg (18).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-rendom.jpg.webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-rendom.jpg (2).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-rendom.jpg (3).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-rendom.jpg (4).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-rendom.jpg (5).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-card" onclick="openLightbox(this)">
+                    <div class="gallery-img-box">
+                        <img src="img/foto-rendom.jpg (6).webp" alt="Kenangan Wanaprasta" loading="lazy">
+                    </div>
+                </div>
+
+            </div><!-- /.gallery-grid -->
+        </div><!-- /.container -->
+    </main>
+
+    <!-- ===== LIGHTBOX MODAL (SATU SAJA) ===== -->
+    <div id="galleryLightbox" class="lightbox-modal" onclick="handleLightboxClick(event)">
+        <button class="lightbox-close" aria-label="Tutup" onclick="closeLightbox()">&times;</button>
+        <img class="lightbox-content" id="lightboxImg" alt="Foto Full Screen" onclick="event.stopPropagation()">
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border:none;">
+                <p>&copy; <span id="tahun"></span> Wanaprasta. Designed &amp; Developed by Rizki Febriansyah.</p>
+                <div class="footer-bottom-links">
+                    <a href="index.html">Beranda</a>
+                    <a href="tentang.html">Tentang</a>
+                    <a href="kontak.html">Kontak</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" aria-label="Kembali ke atas">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script src="script.js"></script>
+    
+</body>
+
+</html>

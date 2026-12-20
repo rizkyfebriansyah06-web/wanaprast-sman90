@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Wanaprasta — komunitas pecinta alam SMAN 90 Jakarta. Jelajahi alam, lestarikan bumi.">
+    <title>Wanaprasta — Organisasi Pecinta Alam</title>
+
+    <!-- ✅ ANTI-FLASH DARK MODE -->
+    <script>
+        (function () {
+            const tema = localStorage.getItem("tema-gelap");
+            if (tema === "aktif" ||
+                (tema === null && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+                document.documentElement.classList.add("dark-mode");
+            }
+        })();
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <!-- CSS Utama -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== HEADER & NAVIGASI ===== -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <a href="index.html" class="logo" style="text-decoration:none;">
+                    <img src="img/foto-logo.jpg.webp" alt="Logo Wanaprasta"
+                        style="height:50px; width:auto; vertical-align:middle; margin-right:10px;">
+                    <span>Wanaprasta</span>
+                </a>
+
+                <nav class="nav-menu" id="navMenu">
+                    <ul>
+                        <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="tentang.html"><i class="fas fa-info-circle"></i> Tentang</a></li>
+                        <li><a href="buku.html"><i class="fas fa-book"></i> Buku Pedoman</a></li>
+                        <li><a href="galeri.html"><i class="fas fa-camera"></i> Galeri</a></li>
+                        <li><a href="kontak.html"><i class="fas fa-envelope"></i> Kontak</a></li>
+                    </ul>
+                </nav>
+
+                <button id="tombol-tema" class="btn-theme" aria-label="Ubah tema">
+                    <i class="fas fa-moon"></i> Mode Gelap
+                </button>
+
+                <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-badge">🌿 Organisasi Pecinta Alam</span>
+                    <h1>Jelajahi Alam,<br>Lestarikan <span class="highlight">Bumi</span></h1>
+
+                    <h3 id="sapaan" style="color: #4caf50; font-family: 'Inter', sans-serif; margin-bottom: 10px;">
+                        Selamat Datang!
+                    </h3>
+
+                    <p>
+                        Wanaprasta adalah komunitas pecinta alam yang berkomitmen
+                        untuk menjaga kelestarian lingkungan dan mengembangkan jiwa
+                        petualangan yang bertanggung jawab.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="kontak.html" class="btn-primary">
+                            <i class="fas fa-handshake"></i> Gabung Sekarang
+                        </a>
+                        <a href="https://www.instagram.com/wanaprasta_90" target="_blank" rel="noopener noreferrer"
+                            class="btn-secondary">
+                            <i class="fas fa-mountain"></i> Lihat Kegiatan
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="img/foto-anggota.jpg.webp" alt="Gunung">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STATISTIK ===== -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span class="stat-number" data-count="1987">0</span>
+                    <span class="stat-label">Tahun Berdiri</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-users"></i>
+                    <span class="stat-number" data-count="13">0</span>
+                    <span class="stat-label">Anggota Aktif</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-users"></i>
+                    <span class="stat-number" data-count="101">0</span>
+                    <span class="stat-label">Alumni Aktif</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-mountain"></i>
+                    <span class="stat-number" data-count="27">0</span>
+                    <span class="stat-label">Ekspedisi</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-tree"></i>
+                    <span class="stat-number" data-count="35">0</span>
+                    <span class="stat-label">Pohon Ditanam</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LAYANAN ===== -->
+    <section class="services" id="layanan">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🌿 Apa Yang Kami Lakukan</span>
+                <h2><span class="highlight">Wanaprasta</span></h2>
+                <p>Berbagai kegiatan untuk pecinta alam dan lingkungan</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Pendakian & Ekspedisi</h3>
+                    <p>Kegiatan pendakian gunung dengan tetap menjaga kelestarian alam dan keselamatan anggota.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Konservasi Lingkungan</h3>
+                    <p>Program pelestarian hutan, penanaman pohon, dan perlindungan satwa liar di Indonesia.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Edukasi Alam</h3>
+                    <p>Pelatihan kepemimpinan, survival, dan pendidikan lingkungan untuk generasi muda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== KEGIATAN ===== -->
+    <section class="activities" id="kegiatan">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">📅 Jadwal & Kegiatan</span>
+                <h2>Kegiatan <span class="highlight">Wanaprasta</span></h2>
+                <p>Ikuti berbagai kegiatan seru bersama Wanaprasta</p>
+            </div>
+
+            <div class="activities-grid">
+
+                <!-- Kegiatan 1 -->
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="img/foto-latihan.jpg.webp" alt="Latihan Fisik">
+                        <span class="activity-tag">Fisik & Materi</span>
+                    </div>
+                    <div class="activity-content">
+                        <h4>Latihan Fisik Dan Materi</h4>
+                        <p class="activity-date">
+                            <i class="far fa-calendar-alt"></i> Kamis-Jumat
+                        </p>
+                        <p>
+                            Kegiatan di Pecinta Alam Wanaprasta tidak hanya tentang menjelajahi alam,
+                            tetapi juga mempersiapkan diri melalui latihan fisik dan pembelajaran materi.
+                        </p>
+                        <button class="btn-more" onclick="toggleText(this)">
+                            Lihat Selengkapnya →
+                        </button>
+                        <div class="more-text">
+                            <p>Latihan fisik dilakukan untuk meningkatkan ketahanan, kekuatan, dan kesiapan anggota
+                                dalam menghadapi berbagai kondisi selama kegiatan di alam terbuka.</p>
+                            <p>Selain latihan fisik, anggota juga mendapatkan berbagai materi dasar kepencintaalaman,
+                                seperti navigasi darat, survival, pertolongan pertama, konservasi lingkungan, serta
+                                teknik-teknik yang diperlukan dalam kegiatan alam bebas.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kegiatan 2 -->
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="img/foto-alam.jpg.webp" alt="Perkenalan Alam">
+                        <span class="activity-tag">Konservasi</span>
+                    </div>
+                    <div class="activity-content">
+                        <h4>Perkenalan Alam Wanaprasta</h4>
+                        <p class="activity-date"></p>
+                        <p>
+                            Kegiatan di Pecinta Alam Wanaprasta tidak hanya tentang menjelajahi alam,
+                            tetapi juga mempersiapkan diri melalui latihan fisik dan pembelajaran materi.
+                        </p>
+                        <button class="btn-more" onclick="toggleText(this)">
+                            Lihat Selengkapnya →
+                        </button>
+                        <div class="more-text">
+                            <p>Latihan fisik dilakukan untuk meningkatkan ketahanan, kekuatan, dan kesiapan anggota
+                                dalam menghadapi berbagai kondisi selama kegiatan di alam terbuka.</p>
+                            <p>Selain latihan fisik, anggota juga mendapatkan berbagai materi dasar kepencintaalaman,
+                                seperti navigasi darat, survival, pertolongan pertama, konservasi lingkungan, serta
+                                teknik-teknik yang diperlukan dalam kegiatan alam bebas.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kegiatan 3 -->
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="img/foto-oriantering.jpg.webp" alt="Orienteering">
+                        <span class="activity-tag">Kompetisi</span>
+                    </div>
+                    <div class="activity-content">
+                        <h4>Orienteering</h4>
+                        <p class="activity-date"></p>
+                        <p>
+                            Orienteering adalah olahraga yang mana seorang orienteer (pelaku
+                            orienteering) menggunakan peta dan kompas dengan tepat dan akurat untuk
+                            menemukan titik di permukaan bumi.
+                        </p>
+                        <button class="btn-more" onclick="toggleText(this)">
+                            Lihat Selengkapnya →
+                        </button>
+                        <div class="more-text">
+                            <p>Hal ini menjadi suatu kenikmatan jika dilakukan di hutan atau sebagai olahraga yang
+                                dilombakan. Standar jalur orienteering terdiri dari start, rangkaian dari titik
+                                kontrol yang ditandai dengan lingkaran, dihubungkan oleh garis.</p>
+                            <p>dan angka agar didatangi oleh peserta, dan finish. Lingkaran pada titik kontrol
+                                terletak di tengah tempat yang akan ditemukan; atau disebut juga deskripsi kontrol
+                                (kadangkala disebut petunjuk).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kegiatan 4 -->
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="img/foto-swp.jpg.webp" alt="Sekolah Alam">
+                        <span class="activity-tag">Edukasi</span>
+                    </div>
+                    <div class="activity-content">
+                        <h4>Sekolah Alam Wanaprasta</h4>
+                        <p class="activity-date"></p>
+                        <p>
+                            Kegiatan di Pecinta Alam Wanaprasta tidak hanya tentang menjelajahi alam,
+                            tetapi juga mempersiapkan diri melalui latihan fisik dan pembelajaran materi.
+                        </p>
+                        <button class="btn-more" onclick="toggleText(this)">
+                            Lihat Selengkapnya →
+                        </button>
+                        <div class="more-text">
+                            <p>Latihan fisik dilakukan untuk meningkatkan ketahanan, kekuatan, dan kesiapan anggota
+                                dalam menghadapi berbagai kondisi selama kegiatan di alam terbuka.</p>
+                            <p>Selain latihan fisik, anggota juga mendapatkan berbagai materi dasar kepencintaalaman,
+                                seperti navigasi darat, survival, pertolongan pertama, konservasi lingkungan, serta
+                                teknik-teknik yang diperlukan dalam kegiatan alam bebas.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kegiatan 5 -->
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="img/foto-panjat.jpg.webp.jpg" alt="Wall Climbing">
+                        <span class="activity-tag">Kompetisi</span>
+                    </div>
+                    <div class="activity-content">
+                        <h4>Wall Climbing</h4>
+                        <p class="activity-date"></p>
+                        <p>
+                            Wall Climbing atau panjat dinding adalah olahraga alam bebas hasil modifikasi dari
+                            panjat tebing asli (rock climbing).
+                        </p>
+                        <button class="btn-more" onclick="toggleText(this)">
+                            Lihat Selengkapnya →
+                        </button>
+                        <div class="more-text">
+                            <p>Olahraga ini menggunakan media dinding buatan yang dilengkapi dengan poin-poin
+                                pijakan dan pegangan buatan manusia.</p>
+                            <p>Olahraga ini menggunakan media dinding buatan yang dilengkapi dengan poin-poin
+                                pijakan dan pegangan buatan manusia.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kegiatan 6 -->
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="img/foto-survival.jpg.webp.jpg" alt="Survival">
+                        <span class="activity-tag">Edukasi</span>
+                    </div>
+                    <div class="activity-content">
+                        <h4>Survival</h4>
+                        <p class="activity-date"></p>
+                        <p>
+                            Survival adalah teknik menyelamatkan diri dari dalam keadaan kritis/darurat dalam suatu
+                            perjalanan atau pengembaraan alam bebas.
+                        </p>
+                        <button class="btn-more" onclick="toggleText(this)">
+                            Lihat Selengkapnya →
+                        </button>
+                        <div class="more-text">
+                            <p>Survival berasal dari kata survive yang artinya berhasil/mampu
+                                mempertahankan diri dari suatu keadaan tertentu.</p>
+                            <p>Dalam hal ini mempertahankan dari keadaan buruk atau
+                                kritis. Orang atau kelompok yang melakukan survival adalah survivor.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div><!-- /.activities-grid -->
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONI ===== -->
+    <section class="testimonials" id="testimoni">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">💚 Kata Mereka</span>
+                <h2>Testimoni <span class="highlight">Anggota</span></h2>
+                <p>Apa yang mereka katakan tentang pengalaman bersama Wanaprasta</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Bergabung dengan Wanaprasta mengubah hidup saya. Saya jadi lebih mencintai alam dan
+                        belajar banyak tentang konservasi. Sangat direkomendasikan!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="img/foto-Rizki.jpg.webp" alt="Rizki Febriansyah">
+                        </div>
+                        <div class="author-info">
+                            <h4>Rizki Febriansyah</h4>
+                            <span>Alumni Aktif</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Wanaprasta bukan sekadar komunitas, tapi keluarga. Setiap kegiatan selalu seru dan
+                        penuh makna. Terima kasih Wanaprasta!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="img/foto-salaman.jpg.webp" alt="Salman Muzhaffar">
+                        </div>
+                        <div class="author-info">
+                            <h4>Salman Muzhaffar</h4>
+                            <span>Alumni Aktif</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Pengalaman pendakian bersama Wanaprasta sangat berkesan. Mentor yang berpengalaman
+                        dan suasana kekeluargaan yang hangat."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="img/foto-manto.jpg.webp" alt="Zubair Syamsudin Sihab">
+                        </div>
+                        <div class="author-info">
+                            <h4>Zubair Syamsudin Sihab</h4>
+                            <span>Pelatih</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <!-- Kolom 1: Logo & Deskripsi -->
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-tree"></i>
+                        <span>Wanaprasta</span>
+                    </div>
+                    <p class="footer-desc">
+                        Komunitas pecinta alam yang berkomitmen menjaga kelestarian lingkungan dan
+                        mengembangkan jiwa petualangan yang bertanggung jawab.
+                    </p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/wanaprasta_90?utm_source=ig_web_button_share_sheet&jplx=ZDNlZDc0MzIxNw==" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtu.be/7G1AacQ_ePM?si=M_XnmAzNL-9mSGEf" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.tiktok.com/@wanaprasta.90?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <!-- Kolom 2: Kontak -->
+                <div class="footer-col">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> <span>Jl. Sabar Raya No. 14 Jakarta Selatan</span></li>
+                        <li><i class="fas fa-phone"></i> <span>+62 812-3456-7890</span></li>
+                        <li><i class="fas fa-envelope"></i> <span>wanaprasta90@gmail.com</span></li>
+                        <li><i class="fas fa-clock"></i> <span>Senin & Jumat: 15:35 - 17:10</span></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 3: Menu -->
+                <div class="footer-col">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="tentang.html"><i class="fas fa-chevron-right"></i> Tentang</a></li>
+                        <li><a href="buku.html"><i class="fas fa-chevron-right"></i> Buku Pedoman</a></li>
+                        <li><a href="galeri.html"><i class="fas fa-chevron-right"></i> Galeri</a></li>
+                        <li><a href="kontak.html"><i class="fas fa-chevron-right"></i> Kontak</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 4: Logo bulat -->
+                <div class="footer-col">
+                    <div class="footer-logo-box">
+                        <img src="img/foto-logo.jpg.webp" alt="Logo Wanaprasta">
+                    </div>
+                </div>
+
+            </div><!-- /.footer-grid -->
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="tahun"></span> Wanaprasta. Designed &amp; Developed by Rizki Febriansyah.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== BACK TO TOP (SATU SAJA) ===== -->
+    <button id="backToTop" aria-label="Kembali ke atas">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
